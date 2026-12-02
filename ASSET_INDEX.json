@@ -1,0 +1,26 @@
+{
+  "unityVersion": "6000.6.11f1",
+  "characters": [
+    "Nam_01_LamQuang",
+    "Nam_02_XichViem",
+    "Nam_03_ThanhLoi",
+    "Nu_01_TuLien",
+    "Nu_02_HongLien",
+    "Nu_03_ThanhNguyet"
+  ],
+  "states": {
+    "idle": 1,
+    "runRight": 3,
+    "runLeft": 3,
+    "jumpRight": 1,
+    "jumpLeft": 1,
+    "skill1Right": 6,
+    "skill1Left": 6
+  },
+  "frameCanvas": [
+    512,
+    512
+  ],
+  "spriteCount": 126,
+  "note": "New Unity test; not tested inside Unity Editor"
+}
